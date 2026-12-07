@@ -1,0 +1,17 @@
+[
+  {
+    "id": "supported",
+    "answer": "You can return unused items within 30 days of delivery. Your refund will go back to your original payment method.",
+    "expected": ["supported", "supported"]
+  },
+  {
+    "id": "unsupported",
+    "answer": "We'll send you a free prepaid return label and a 10% discount code for your next order.",
+    "expected": ["not_supported"]
+  },
+  {
+    "id": "partial",
+    "answer": "Refunds are processed within 5-7 business days. You can also choose store credit instead of a refund.",
+    "expected": ["supported", "not_supported"]
+  }
+]
